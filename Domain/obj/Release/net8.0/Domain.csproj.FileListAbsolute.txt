@@ -1,0 +1,12 @@
+E:\ASP.Net\src\Authentication\Domain\bin\Release\net8.0\Domain.deps.json
+E:\ASP.Net\src\Authentication\Domain\bin\Release\net8.0\Domain.dll
+E:\ASP.Net\src\Authentication\Domain\bin\Release\net8.0\Domain.pdb
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\Domain.csproj.AssemblyReference.cache
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\Domain.AssemblyInfoInputs.cache
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\Domain.AssemblyInfo.cs
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\Domain.csproj.CoreCompileInputs.cache
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\Domain.dll
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\refint\Domain.dll
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\Domain.pdb
+E:\ASP.Net\src\Authentication\Domain\obj\Release\net8.0\ref\Domain.dll

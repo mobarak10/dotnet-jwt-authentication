@@ -1,0 +1,17 @@
+E:\ASP.Net\src\Authentication\Application\bin\Release\net8.0\Application.deps.json
+E:\ASP.Net\src\Authentication\Application\bin\Release\net8.0\Application.dll
+E:\ASP.Net\src\Authentication\Application\bin\Release\net8.0\Application.pdb
+E:\ASP.Net\src\Authentication\Application\bin\Release\net8.0\Domain.dll
+E:\ASP.Net\src\Authentication\Application\bin\Release\net8.0\Infrastructure.dll
+E:\ASP.Net\src\Authentication\Application\bin\Release\net8.0\Infrastructure.pdb
+E:\ASP.Net\src\Authentication\Application\bin\Release\net8.0\Domain.pdb
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Application.csproj.AssemblyReference.cache
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Application.AssemblyInfoInputs.cache
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Application.AssemblyInfo.cs
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Application.csproj.CoreCompileInputs.cache
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Applicat.44B5EDA2.Up2Date
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Application.dll
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\refint\Application.dll
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\Application.pdb
+E:\ASP.Net\src\Authentication\Application\obj\Release\net8.0\ref\Application.dll
