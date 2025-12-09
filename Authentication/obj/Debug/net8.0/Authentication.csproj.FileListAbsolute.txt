@@ -178,4 +178,4 @@ E:\ASP.Net\src\Authentication\Authentication\bin\Debug\net8.0\zh-Hant\Microsoft.
 E:\ASP.Net\src\Authentication\Authentication\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
 E:\ASP.Net\src\Authentication\Authentication\bin\Debug\net8.0\System.ClientModel.dll
 E:\ASP.Net\src\Authentication\Authentication\bin\Debug\net8.0\System.Formats.Asn1.dll
-E:\ASP.Net\src\Authentication\Authentication\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\ASP.Net\src\Authentication\Authentication\obj\Debug\net8.0\Authentication.sourcelink.json

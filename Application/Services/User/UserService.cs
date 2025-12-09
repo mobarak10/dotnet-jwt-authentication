@@ -39,15 +39,10 @@ namespace Application.Services.User
             throw new NotImplementedException();
         }
 
-        public async Task<UserEntity?> GetUserByEmailAsync(string email)
+        public async Task<UserEntity> GetUserByEmailAsync(string email)
         {
             return await repository.GetByEmailAsync(email);
         }
-
-        //internal async Task<string> GenerateJwtToken(Task<UserEntity?> user)
-        //{
-        //    throw new NotImplementedException();
-        //}
 
         internal async Task<string> GenerateJwtToken(UserEntity user, string role)
         {

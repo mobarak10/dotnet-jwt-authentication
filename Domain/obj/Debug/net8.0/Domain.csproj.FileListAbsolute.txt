@@ -10,3 +10,4 @@ E:\ASP.Net\src\Authentication\Domain\obj\Debug\net8.0\Domain.dll
 E:\ASP.Net\src\Authentication\Domain\obj\Debug\net8.0\refint\Domain.dll
 E:\ASP.Net\src\Authentication\Domain\obj\Debug\net8.0\Domain.pdb
 E:\ASP.Net\src\Authentication\Domain\obj\Debug\net8.0\ref\Domain.dll
+E:\ASP.Net\src\Authentication\Domain\obj\Debug\net8.0\Domain.sourcelink.json

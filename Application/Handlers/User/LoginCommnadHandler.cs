@@ -1,20 +1,25 @@
 ﻿using Application.Commands.User;
+using Application.DTOs.User;
 using Application.Services.User;
 using MediatR;
 
 namespace Application.Handlers.User
 {
-    public class LoginCommnadHandler(UserService service) : IRequestHandler<LoginCommand, string>
+    public class LoginCommnadHandler(UserService service) : IRequestHandler<LoginCommand, LoginResult>
     {
-        public Task<string> Handle(LoginCommand request, CancellationToken cancellationToken)
+        public async Task<LoginResult> Handle(LoginCommand request, CancellationToken cancellationToken)
         {
-            var user = service.GetUserByEmailAsync(request.Email) ?? throw new Exception("User not found");
+            var user = await service.GetUserByEmailAsync(request.Email);
 
-            //if (user.Password != request.Password)
-            //    throw new Exception("Invalid password");
-            var role = "admin"; // This can be fetched from user data if roles are implemented
+            if (user == null)
+                return new LoginResult(false, "User not found", null);
 
-            return service.GenerateJwtToken(user.Result, role);
+            if (user.Password != request.Password)
+                return new LoginResult(false, "Invalid password", null);
+
+            var token = await service.GenerateJwtToken(user, "admin");
+
+            return new LoginResult(true, "Login success", token);
         }
     }
 }

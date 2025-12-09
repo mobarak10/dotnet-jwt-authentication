@@ -15,3 +15,4 @@ E:\ASP.Net\src\Authentication\Application\bin\Debug\net8.0\Infrastructure.dll
 E:\ASP.Net\src\Authentication\Application\bin\Debug\net8.0\Infrastructure.pdb
 E:\ASP.Net\src\Authentication\Application\bin\Debug\net8.0\Domain.pdb
 E:\ASP.Net\src\Authentication\Application\obj\Debug\net8.0\Applicat.44B5EDA2.Up2Date
+E:\ASP.Net\src\Authentication\Application\obj\Debug\net8.0\Application.sourcelink.json

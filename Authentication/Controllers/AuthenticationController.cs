@@ -1,6 +1,8 @@
 ﻿using Application.Commands.User;
 using Application.DTOs.User;
+using Application.Queries;
 using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Authentication.Controllers
@@ -30,6 +32,15 @@ namespace Authentication.Controllers
             var token = await sender.Send(command);
 
             return Ok(new { token });
+        }
+
+        [Authorize(Roles = "admin")]
+        [HttpGet("user-details")]
+        public async Task<ViewUserDto?> GetUserByIdAsync(int userId)
+        {
+            var command = new GetUserByIdQuery(userId);
+            var user = await sender.Send(command);
+            return user;
         }
     }
 }
